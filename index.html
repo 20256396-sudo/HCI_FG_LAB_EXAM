@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>About Me</title>
+    <title>My Links</title>
     <style>
         body {
             font-family: Arial, sans-serif;
@@ -27,8 +27,8 @@
         }
 
         .profile-pic {
-            width: 300px;
-            height: 300px;
+            width: 200px;
+            height: 200px;
             border-radius: 50%;
             overflow: hidden;
             border: 5px solid #fff;
@@ -42,21 +42,59 @@
             object-fit: cover;
         }
 
-        .quote {
+        .links-container {
             max-width: 600px;
-            text-align: center;
-            padding: 20px 40px;
+            width: 90%;
+            padding: 30px;
             background-color: rgba(255, 255, 255, 0.9);
             border-radius: 15px;
             box-shadow: 0px 4px 15px rgba(0, 0, 0, 0.2);
             margin-bottom: 40px;
         }
 
-        .quote p {
-            font-size: 1.3em;
-            font-style: italic;
+        .links-container h2 {
+            text-align: center;
             color: #333;
-            margin: 0;
+            margin-bottom: 25px;
+            font-size: 1.5em;
+        }
+
+        .social-link {
+            display: block;
+            padding: 15px 20px;
+            margin: 15px 0;
+            background-color: #333;
+            color: #fff;
+            text-decoration: none;
+            border-radius: 8px;
+            text-align: center;
+            font-size: 1.1em;
+            transition: background-color 0.3s;
+            box-shadow: 0px 3px 10px rgba(0, 0, 0, 0.2);
+        }
+
+        .social-link:hover {
+            background-color: #555;
+        }
+
+        .instagram {
+            background: linear-gradient(45deg, #f09433 0%, #e6683c 25%, #dc2743 50%, #cc2366 75%, #bc1888 100%);
+        }
+
+        .tiktok {
+            background-color: #000;
+        }
+
+        .facebook {
+            background-color: #1877f2;
+        }
+
+        .linktree {
+            background-color: #39e09b;
+        }
+
+        .youtube {
+            background-color: #ff0000;
         }
 
         .navigation {
@@ -96,14 +134,34 @@
         <img src="Me.jpg" alt="My Profile Picture">
     </div>
 
-    <h1>Rainnier Singson</h1>
+    <h1>Connect With Me</h1>
 
-    <div class="quote">
-        <p>"Only those who will risk going too far can possibly find out how far one can go." - TS. Eliot</p>
+    <div class="links-container">
+        <h2>My Social Links</h2>
+        
+        <a href="https://www.instagram.com/rainnier.singson/" class="social-link instagram" target="_blank">
+            📸 Instagram
+        </a>
+        
+        <a href="https://www.tiktok.com/@rainniersingson" class="social-link tiktok" target="_blank">
+            🎵 TikTok
+        </a>
+        
+        <a href="https://www.facebook.com/rainniersingson/" class="social-link facebook" target="_blank">
+            👥 Facebook
+        </a>
+        
+        <a href="https://www.linktr.ee/rainniersson" class="social-link linktree" target="_blank">
+            🔗 Linktree
+        </a>
+        
+        <a href="https://www.youtube.com/@rainniersingson" class="social-link youtube" target="_blank">
+            ▶️ YouTube
+        </a>
     </div>
 
     <div class="navigation">
-        <a href="Activity3_About_Singson.html" class="nav-btn">Next →</a>
+        <a href="Activity3_About_Singson.html" class="nav-btn">← Back</a>
     </div>
 
     <img src="Logo.png" alt="Logo" class="logo">
