@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Me - Bio</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-image: url('Background.jpg');
+            background-size: cover;
+            background-position: center;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            position: relative;
+        }
+
+        h1 {
+            font-size: 3em;
+            margin: 20px 0;
+            color: #333;
+        }
+
+        .profile-pic {
+            width: 300px;
+            height: 300px;
+            border-radius: 50%;
+            overflow: hidden;
+            border: 5px solid #fff;
+            box-shadow: 0px 4px 15px rgba(0, 0, 0, 0.3);
+            margin-bottom: 30px;
+        }
+
+        .profile-pic img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        .bio {
+            max-width: 800px;
+            text-align: center;
+            padding: 30px;
+            background-color: rgba(255, 255, 255, 0.9);
+            border-radius: 15px;
+            box-shadow: 0px 4px 15px rgba(0, 0, 0, 0.2);
+            margin-bottom: 40px;
+        }
+
+        .bio p {
+            font-size: 1.1em;
+            line-height: 1.8;
+            color: #333;
+            margin: 15px 0;
+        }
+
+        .navigation {
+            display: flex;
+            gap: 20px;
+            margin-bottom: 40px;
+        }
+
+        .nav-btn {
+            padding: 12px 30px;
+            font-size: 1.1em;
+            background-color: #333;
+            color: #fff;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+            text-decoration: none;
+            box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.2);
+            transition: background-color 0.3s;
+        }
+
+        .nav-btn:hover {
+            background-color: #555;
+        }
+
+        .logo {
+            position: absolute;
+            bottom: 20px;
+            right: 20px;
+            width: 100px;
+            height: auto;
+        }
+    </style>
+</head>
+<body>
+    <div class="profile-pic">
+        <img src="Me.jpg" alt="My Profile Picture">
+    </div>
+
+    <h1>Rainnier Singson</h1>
+
+    <div class="bio">
+        <p>I'm an 18-year-old living in Baguio City, currently studying ACT-Multimedia at University of Baguio. I'm a hard-working individual who balances school, work, content creation, and travel.</p>
+        
+        <p>I'm passionate about creating art in various forms - making films, editing photos and videos, graphic design, and computer-generated graphics (CGI/VFX). I chose ACT-Multimedia to graduate earlier and have more time to pursue my creative passion.</p>
+        
+        <p>When I'm not creating, you'll find me exploring the world, solving Rubix Cubes, performing card magic and sleight of hand, and gaming.</p>
+    </div>
+
+    <div class="navigation">
+        <a href="Activity3_Home_Singson.html" class="nav-btn">← Back</a>
+        <a href="Activity3_Links_Singson.html" class="nav-btn">Next →</a>
+    </div>
+
+    <img src="Logo.png" alt="Logo" class="logo">
+</body>
+</html>
